@@ -1,0 +1,15 @@
+RUMBLE HOCKEY - projet Android (WebView)
+
+Le jeu est dans app/src/main/assets/index.html (HTML/JS, fonctionne hors ligne).
+
+OPTION A - Android Studio (sur PC / Mac)
+  1. Ouvrir ce dossier dans Android Studio (File > Open).
+  2. Attendre la synchronisation Gradle.
+  3. Build > Build APK(s). L'APK est dans app/build/outputs/apk/.
+
+OPTION B - Sans rien installer (GitHub Actions)
+  1. Créer un dépôt GitHub (gratuit) et y envoyer tout ce dossier.
+  2. Onglet "Actions" > "Build APK" (se lance tout seul au push).
+  3. Télécharger l'artefact "RumbleHockey-apk" : il contient app-release.apk.
+
+Installer l'APK sur le téléphone : autoriser "sources inconnues" quand Android le demande.
